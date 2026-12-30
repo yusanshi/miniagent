@@ -1,0 +1,4 @@
+model = "deepseek-flash"
+model_reasoning_effort = "high"
+base_url = "https://api.deepseek.com/"
+api_key = ""

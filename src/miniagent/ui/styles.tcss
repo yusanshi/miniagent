@@ -1,0 +1,190 @@
+Screen {
+    layout: vertical;
+    overflow-y: hidden;
+    background: ansi_default;
+}
+
+#chat-history {
+    width: 100%;
+    height: 1fr;
+    padding: 0;
+    background: ansi_default;
+    scrollbar-gutter: stable;
+    scrollbar-size-vertical: 1;
+    scrollbar-color: $scrollbar-thumb;
+    scrollbar-color-hover: $scrollbar-thumb-hover;
+    scrollbar-color-active: $scrollbar-thumb-active;
+    scrollbar-background: ansi_default;
+    scrollbar-background-hover: ansi_default;
+    scrollbar-background-active: ansi_default;
+}
+
+.msg-row {
+    width: 100%;
+    height: auto;
+    margin: 1 0;
+    padding: 0;
+}
+
+.msg-bar {
+    width: 1;
+    height: 100%;
+    dock: left;
+    text-style: none;
+}
+
+.msg-body {
+    width: 1fr;
+    height: auto;
+    padding: 0 1;
+}
+
+.msg-system,
+.msg-system .msg-bar,
+.msg-system .msg-body {
+    color: $warning;
+    background: $panel;
+}
+
+.msg-user,
+.msg-user .msg-body {
+    background: $primary-background;
+}
+
+.msg-user .msg-bar {
+    color: $accent;
+    background: $primary-background;
+}
+
+.msg-thinking {
+    background: ansi_default;
+}
+
+.msg-thinking .msg-body {
+    color: $text-muted;
+    text-style: italic;
+    background: ansi_default;
+}
+
+.msg-thinking .msg-bar {
+    color: $surface-lighten-2;
+    background: ansi_default;
+    text-style: none;
+}
+
+.msg-tool,
+.msg-tool .msg-body {
+    color: $secondary;
+    background: ansi_default;
+}
+
+.msg-tool .msg-bar {
+    color: $secondary;
+    background: ansi_default;
+}
+
+.msg-assistant,
+.msg-assistant .msg-body {
+    background: ansi_default;
+}
+
+.msg-assistant .msg-bar {
+    color: $success;
+    background: ansi_default;
+}
+
+.msg-assistant Markdown > *:first-child {
+    margin-top: 0;
+}
+
+.msg-assistant Markdown > *:last-child {
+    margin-bottom: 0;
+}
+
+.msg-error,
+.msg-error .msg-body {
+    color: $error;
+    background: ansi_default;
+}
+
+.msg-error .msg-bar {
+    color: $error;
+    background: ansi_default;
+}
+
+#input-box {
+    width: 100%;
+    height: auto;
+    min-height: 3;
+    margin: 0;
+    padding: 1 0 0 0;
+    background: $input-bg;
+}
+
+#input-row {
+    width: 100%;
+    height: auto;
+    padding: 0;
+    background: $input-bg;
+}
+
+#input-prompt {
+    width: 2;
+    height: auto;
+    color: $text-muted;
+    background: $input-bg;
+}
+
+#chat-input {
+    width: 1fr;
+    height: 1;
+    min-height: 1;
+    border: none;
+    padding: 0;
+    color: #ffffff;
+    background: $input-bg;
+    scrollbar-gutter: stable;
+    scrollbar-size-vertical: 1;
+    scrollbar-color: $scrollbar-thumb;
+    scrollbar-color-hover: $scrollbar-thumb-hover;
+    scrollbar-color-active: $scrollbar-thumb-active;
+    scrollbar-background: $input-bg;
+    scrollbar-background-hover: $input-bg;
+    scrollbar-background-active: $input-bg;
+}
+
+#chat-input:focus {
+    border: none;
+}
+
+#chat-input .text-area--cursor-line {
+    background: $input-bg;
+}
+
+#chat-input .text-area--cursor,
+#chat-input:dark .text-area--cursor {
+    color: #1e1e1e;
+    background: #ffffff;
+    text-style: none;
+}
+
+#status-bar {
+    width: 100%;
+    height: 1;
+    background: $input-bg;
+    color: $text-muted;
+    padding: 0 1;
+}
+
+#status-copy {
+    width: 1fr;
+    color: $success;
+    background: $input-bg;
+}
+
+#status-model {
+    width: auto;
+    text-align: right;
+    color: $text-muted;
+    background: $input-bg;
+}
